@@ -1,1 +1,18 @@
 /* Add CSS Styling */
+.odd {
+  background-color: #ffaaaa;
+  font-family: Verdana, "DejaVu Sans", sans-serif;
+}
+#one-id {
+  color: blue;
+  font-size: 36px;
+}
+
+#another-id {
+  background-color: #80ff80;
+  font-size: 24px;
+  font-weight: bold;
+}
+.cooler {
+    font-size: 24px;
+}
