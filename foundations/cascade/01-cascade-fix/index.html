@@ -1,22 +1,40 @@
+
 <!DOCTYPE html>
 <html lang="en">
-  <head>
+<head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fix the Cascade</title>
+    <title>HTML and CSS Practice</title>
     <link rel="stylesheet" href="style.css">
-  </head>
-  <body>
-    <p class="para">I'm just a paragraph with extra bold text!</p>
-    <p class="para small-para">I'm a smaller paragraph, also with extra bold text!</p>
+</head>
+<body>
 
-    <button id="confirm-button" class="button confirm">Confirm</button>
-    <button id="cancel-button" class="button cancel">Cancel</button>
+    <div class="container">
 
-    <div class="text">I'm a div with thin text!</div>
-    <div class="text">I'm a div with thin text and a child div!
-      <div class="text child">I'm a smaller child div with extra bold text.</div>
+        <p class="main-paragraph">
+            I'm just a paragraph with extra bold text!
+        </p>
+
+        <p class="small-paragraph">
+            I'm a smaller paragraph, also with extra bold text!
+        </p>
+
+        <button class="confirm">Confirm</button>
+        <button class="cancel">Cancel</button>
+
+        <div>
+            I'm a div with thin text!
+        </div>
+
+        <div>
+            I'm a div with thin text and a child div!
+
+            <div class="child">
+                I'm a smaller child div with extra bold text.
+            </div>
+        </div>
+
     </div>
-  </body>
+
+</body>
 </html>
